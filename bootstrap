@@ -4,7 +4,6 @@ set -e
 
 here="$(realpath "$(dirname "$0")")"
 . "$here"/config/bash/env
-test -r "$here"/config/bash/secret && . "$here"/config/bash/secret
 
 for dir in \
   "config" \
@@ -61,13 +60,4 @@ mkdir -p "$XDG_DATA_HOME"/mangohud
 if test "$1" = "-i" || test "$1" = "--install"
 then
   pkg-install
-fi
-
-if test -n "$MULLVAD_ACCOUNT_NUMBER" && \
-  mullvad account get 2>/dev/null | grep -qi 'not logged in'
-then
-  mullvad account login "$MULLVAD_ACCOUNT_NUMBER"
-  mullvad lockdown-mode set on
-  mullvad auto-connect set on
-  mullvad relay set location de
 fi

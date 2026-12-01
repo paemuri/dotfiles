@@ -1,8 +1,0 @@
-#!/bin/sh
-
-set -e
-
-mullvad connect
-mullvad auto-connect set on
-mullvad lockdown-mode set on
-systemctl --user enable --now transmission.service

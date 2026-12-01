@@ -1,8 +1,0 @@
-#!/bin/sh
-
-set -e
-
-systemctl --user disable --now transmission.service
-mullvad lockdown-mode set off
-mullvad auto-connect set off
-mullvad disconnect

@@ -74,14 +74,6 @@ skip the launcher window.
 Script to handle mic/audio volume and mute, and also send the correct value to
 wob.
 
-### `vpn-connect`
-
-Connects to Mullvad and starts Transmission.
-
-### `vpn-disconnect`
-
-Stops Transmission and disconnects from Mullvad.
-
 ### `weather`
 
 Shows weather info from [wttr.in][2] on the terminal.
